@@ -1,0 +1,43 @@
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+respaldo_.venv/
+respaldo_venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Datasets originales y procesados
+/ResPlan/
+Swiss_Dwellings/
+swiss_dwellings/
+datasets/
+datos_procesados/
+geometries.csv
+
+# Modelos entrenados y archivos pesados
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.h5
+*.parquet
+*.zip
+*.tar.gz
+
+# Credenciales
+.env
+.env.*
+*.pem
+*.key
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
